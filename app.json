@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "AntiGravity 3D",
+    "slug": "anti-gravity-3d",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0E12"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.antigravity.three-d-converter",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app requires camera access to snap pictures of 2D objects and generate 3D models."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D0E12"
+      },
+      "package": "com.antigravity.threedconverter",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow AntiGravity 3D to access your camera to capture pictures for 3D modeling."
+        }
+      ]
+    ]
+  }
+}
